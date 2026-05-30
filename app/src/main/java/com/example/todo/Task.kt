@@ -1,0 +1,12 @@
+package com.example.todo
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "TaskTable")
+data class Task (
+    @PrimaryKey(autoGenerate = true)
+    val id:Int=0,
+    var title: String,
+    val description: String
+)
